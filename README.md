@@ -1,2 +1,4 @@
-# williams_phil2390_final_manson
-PHIL2390 Final 12/20/2026
+# PHIL2390 | Molly Williams | Conversion and Control in the Manson Family | 12/20/2026 
+
+## Run locally
+Open `index.html` in a browser.
